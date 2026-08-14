@@ -1,5 +1,5 @@
-export const SITE_NAME = "TrueTopReviews";
-export const SITE_URL = "https://truetopreviews.com";
+export const SITE_NAME = "BestTopReviews";
+export const SITE_URL = "https://besttopreviews.com";
 export const SITE_DESCRIPTION =
   "Expert reviews and comparisons of the best software and services. Honest ratings to help you make informed decisions.";
 export const DEFAULT_OG_IMAGE = "/images/brand/og-default.jpg";

@@ -11,7 +11,7 @@ function safeDate(dateStr: string | undefined): Date {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = "https://truetopreviews.com";
+  const baseUrl = "https://besttopreviews.com";
 
   const staticRoutes = [
     { url: baseUrl, lastModified: new Date(), changeFrequency: "daily" as const, priority: 1 },

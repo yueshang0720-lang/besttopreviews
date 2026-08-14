@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://truetopreviews.com
+Host: https://besttopreviews.com
 
 # Sitemaps
-Sitemap: https://truetopreviews.com/sitemap.xml
+Sitemap: https://besttopreviews.com/sitemap.xml

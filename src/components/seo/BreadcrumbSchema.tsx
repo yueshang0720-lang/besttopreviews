@@ -11,7 +11,7 @@ export function BreadcrumbSchema({ items }: { items: BreadcrumbItem[] }) {
       "@type": "ListItem",
       position: index + 1,
       name: item.label,
-      item: `https://truetopreviews.com${item.href}`,
+      item: `https://besttopreviews.com${item.href}`,
     })),
   };
 

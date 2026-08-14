@@ -33,7 +33,7 @@
   "awards": [{ "tier": "excellence", "label": "Most Transparent Audit", "description": "Industry-first always-on KPMG audit" }],
   "lastUpdated": "2026-06-20T00:00:00Z",
   "reviewDate": "2025-03-15T00:00:00Z",
-  "author": { "name": "Alex Chen", "title": "Senior Cybersecurity Analyst", "bio": "Alex has tested over 50 VPN services across 5 years at TrueTopReviews. He holds CISSP and CEH certifications.", "avatar": "alex-chen.jpg" },
+  "author": { "name": "Alex Chen", "title": "Senior Cybersecurity Analyst", "bio": "Alex has tested over 50 VPN services across 5 years at BestTopReviews. He holds CISSP and CEH certifications.", "avatar": "alex-chen.jpg" },
   "affiliateUrl": "https://www.purevpn.com",
   "comparisonData": {
     "serverCount": "6,500+",
@@ -52,7 +52,7 @@
     "warrantCanary": true
   },
   "seoMeta": {
-    "title": "PureVPN Review 2026: 7.8/10 Rating | TrueTopReviews",
+    "title": "PureVPN Review 2026: 7.8/10 Rating | BestTopReviews",
     "description": "In-depth PureVPN review covering features, pricing, speed tests, and security. Rated 7.8/10 by our experts. See if it is right for you.",
     "keywords": ["PureVPN review", "best VPN", "VPN review 2026", "PureVPN pricing"]
   }

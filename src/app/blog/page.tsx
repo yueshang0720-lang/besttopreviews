@@ -4,7 +4,7 @@ import { loadAllBlogPosts } from "@/lib/content/blog";
 import { formatDate } from "@/lib/utils";
 
 export const metadata = {
-  title: "Buying Guides & Articles | TrueTopReviews",
+  title: "Buying Guides & Articles | BestTopReviews",
   description: "Expert buying guides, comparisons, and educational articles to help you make informed decisions.",
 };
 

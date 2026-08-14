@@ -1,6 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: "https://truetopreviews.com",
+  siteUrl: "https://besttopreviews.com",
   generateRobotsTxt: true,
   generateIndexSitemap: false,
   sitemapSize: 5000,

@@ -2,7 +2,7 @@ import { Container } from "@/components/ui";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { loadPage } from "@/lib/content/pages";
 
-export const metadata = { title: "How We Test | TrueTopReviews" };
+export const metadata = { title: "How We Test | BestTopReviews" };
 
 export default async function HowWeTestPage() {
   const page = await loadPage("how-we-test");

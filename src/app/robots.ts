@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/api/", "/search?q="],
     },
-    sitemap: "https://truetopreviews.com/sitemap.xml",
+    sitemap: "https://besttopreviews.com/sitemap.xml",
   };
 }

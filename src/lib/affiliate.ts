@@ -13,7 +13,7 @@ export function buildAffiliateUrl(
   try {
     const url = new URL(baseUrl);
     // Standard tracking parameters — customize these for your affiliate network
-    url.searchParams.set("ref", "ttr"); // TrueTopReviews referrer
+    url.searchParams.set("ref", "btr"); // BestTopReviews referrer
     url.searchParams.set("pid", productSlug); // Product ID for analytics
     return url.toString();
   } catch {

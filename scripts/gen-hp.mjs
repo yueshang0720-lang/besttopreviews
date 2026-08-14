@@ -27,7 +27,7 @@ for (const p of list) {
     author: { name: "Sarah Mitchell", title: "Senior Tech Reviewer", bio: "Sarah has tested over 100 audio products across 7 years.", avatar: "sarah-mitchell.jpg" },
     affiliateUrl: p.u,
     comparisonData: { anc: true, transparency: true, wirelessCharging: false, waterResistance: "IPX4", batteryLife: "6h", spatialAudio: true, hiResAudio: false },
-    seoMeta: { title: p.n + " Review 2026: " + p.r + "/10 | TrueTopReviews", description: "In-depth " + p.n + " review covering sound quality, ANC, and features. Rated " + p.r + "/10.", keywords: [p.n + " review", "wireless earbuds"] }
+    seoMeta: { title: p.n + " Review 2026: " + p.r + "/10 | BestTopReviews", description: "In-depth " + p.n + " review covering sound quality, ANC, and features. Rated " + p.r + "/10.", keywords: [p.n + " review", "wireless earbuds"] }
   };
   writeFileSync("content/products/headphones/" + p.s + ".json", JSON.stringify(d, null, 2), "utf-8");
   console.log("Created: " + p.s);

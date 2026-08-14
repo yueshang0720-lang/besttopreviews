@@ -9,7 +9,7 @@ import { loadAllCategories } from "@/lib/content/categories";
 import { loadFeaturedProducts, loadDealsProducts, loadLatestReviews } from "@/lib/content/products";
 
 export const metadata: Metadata = {
-  title: "TrueTopReviews — Expert Reviews & Comparisons",
+  title: "BestTopReviews — Expert Reviews & Comparisons",
   description:
     "Expert reviews and comparisons of the best software, electronics, and home appliances. Honest ratings and exclusive deals to help you make informed decisions.",
 };

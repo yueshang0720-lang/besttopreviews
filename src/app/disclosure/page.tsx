@@ -2,7 +2,7 @@ import { Container } from "@/components/ui";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { loadPage } from "@/lib/content/pages";
 
-export const metadata = { title: "Affiliate Disclosure | TrueTopReviews" };
+export const metadata = { title: "Affiliate Disclosure | BestTopReviews" };
 
 export default async function DisclosurePage() {
   const page = await loadPage("disclosure");

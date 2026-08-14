@@ -3,7 +3,7 @@ import { Container } from "@/components/ui";
 import { SearchContent } from "./SearchContent";
 
 export const metadata = {
-  title: "Search | TrueTopReviews",
+  title: "Search | BestTopReviews",
   description: "Search our database of expert reviews and comparisons.",
 };
 
