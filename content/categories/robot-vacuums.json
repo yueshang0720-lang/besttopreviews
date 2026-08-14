@@ -1,7 +1,7 @@
 {
   "slug": "robot-vacuums",
   "name": "Robot Vacuums",
-  "description": "Keep your floors spotless with the best robot vacuums of 2026. From budget cleaners to AI-powered mops.",
+  "description": "We put the latest robot vacuums on real floors to find the ones that clean well and don't get stuck.",
   "longDescription": "We ran 15 robot vacuums through identical obstacle courses, carpet deep-clean tests, and mopping trials. Our rankings reflect real-world cleaning performance, navigation intelligence, and maintenance convenience.",
   "icon": "vacuum-icon.svg",
   "image": "vacuum-hero.jpg",
@@ -21,9 +21,9 @@
     "Maintenance — Dust bin capacity, filter replacement cost, and brush tangling resistance"
   ],
   "seoMeta": {
-    "t": "10 Best Robot Vacuums of 2026 — Expert Reviews & Rankings | BestTopReviews",
-    "d": "We tested 15 robot vacuums to find the 10 best. Compare cleaning power, navigation, and pricing.",
-    "k": [
+    "title": "The Best Robot Vacuums of 2026 — Our Editors' Picks",
+    "description": "We tested the top Robot Vacuums and narrowed it down to the 5 worth your money. Compare our picks and what we'd actually buy in 2026.",
+    "keywords": [
       "best robot vacuum",
       "vacuum review",
       "robot vacuum comparison"

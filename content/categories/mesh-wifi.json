@@ -1,7 +1,7 @@
 {
   "slug": "mesh-wifi",
   "name": "Mesh WiFi Systems",
-  "description": "Eliminate dead zones with the best mesh WiFi systems. Expert reviews for homes of every size, from apartments to large houses.",
+  "description": "We tested the top mesh systems to find the ones that end dead zones without overcharging.",
   "longDescription": "We tested 12 mesh WiFi systems for coverage, speed, ease of setup, and advanced features. Our picks ensure strong, reliable WiFi in every corner of your home.",
   "icon": "mesh-wifi-icon.svg",
   "image": "mesh-wifi-hero.jpg",
@@ -18,9 +18,9 @@
     "Features"
   ],
   "seoMeta": {
-    "t": "Best Mesh WiFi Systems of 2026 — Expert Reviews | BestTopReviews",
-    "d": "We tested 12 mesh WiFi systems to find the best for coverage, speed, and value. Compare TP-Link, Eero, Nest, and more.",
-    "k": [
+    "title": "The Best Mesh WiFi Systems of 2026 — Our Editors' Picks",
+    "description": "We tested the top Mesh WiFi Systems and narrowed it down to the 2 worth your money. Compare our picks and what we'd actually buy in 2026.",
+    "keywords": [
       "best mesh wifi",
       "wifi router",
       "mesh network",

@@ -14,7 +14,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: `${SITE_NAME} — Expert Reviews & Comparisons`,
+    default: `${SITE_NAME} — Independent Reviews & Editor-Curated Picks`,
     template: `%s — ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
@@ -23,12 +23,12 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: SITE_NAME,
-    title: `${SITE_NAME} — Expert Reviews & Comparisons`,
+    title: `${SITE_NAME} — Independent Reviews & Editor-Curated Picks`,
     description: SITE_DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_NAME} — Expert Reviews & Comparisons`,
+    title: `${SITE_NAME} — Independent Reviews & Editor-Curated Picks`,
     description: SITE_DESCRIPTION,
   },
   robots: {

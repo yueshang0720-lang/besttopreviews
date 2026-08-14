@@ -1,7 +1,7 @@
 {
   "slug": "security-cameras",
   "name": "Security Cameras",
-  "description": "Protect your home with the best wireless security cameras. Expert reviews of indoor, outdoor, and floodlight cameras for every budget.",
+  "description": "The security cameras our editors would mount at their own front doors.",
   "longDescription": "We installed and tested 18 security cameras for video quality, night vision, motion detection accuracy, and app experience. Our picks cover every need from doorbell cams to full property surveillance.",
   "icon": "security-cameras-icon.svg",
   "image": "security-cameras-hero.jpg",
@@ -19,9 +19,9 @@
     "Features"
   ],
   "seoMeta": {
-    "t": "Best Home Security Cameras of 2026 — Expert Reviews | BestTopReviews",
-    "d": "We tested 18 security cameras for video quality, night vision, and smart features. Compare wireless indoor and outdoor cameras.",
-    "k": [
+    "title": "The Best Security Cameras of 2026 — Our Editors' Picks",
+    "description": "We tested the top Security Cameras and narrowed it down to the 3 worth your money. Compare our picks and what we'd actually buy in 2026.",
+    "keywords": [
       "best security camera",
       "wireless camera",
       "outdoor camera",

@@ -1,11 +1,22 @@
 {
   "slug": "antivirus",
   "name": "Antivirus Software",
-  "description": "Protect your devices from malware, ransomware, and cyber threats with the best antivirus software of 2026.",
+  "description": "We put the leading antivirus suites through their paces to separate real protection from marketing.",
   "longDescription": "We installed and tested 20+ antivirus solutions over 6 months to identify the 10 best options for every need and budget. Our testing included malware detection benchmarks using both known and zero-day threats, system performance impact measurements, phishing protection tests, and usability evaluations across Windows, Mac, Android, and iOS.",
   "icon": "antivirus-icon.svg",
   "image": "antivirus-hero.jpg",
-  "products": ["bitdefender", "norton-360", "totalav", "mcafee", "malwarebytes", "avast-one", "eset", "kaspersky", "trend-micro", "webroot"],
+  "products": [
+    "bitdefender",
+    "norton-360",
+    "totalav",
+    "mcafee",
+    "malwarebytes",
+    "avast-one",
+    "eset",
+    "kaspersky",
+    "trend-micro",
+    "webroot"
+  ],
   "buyingGuideIntro": "Choosing the right antivirus requires balancing protection strength against system performance impact. Our testing evaluates every product across detection rates, system resource usage, and extra features.",
   "testingCriteria": [
     "Malware Detection — We test against 100,000+ malware samples including viruses, ransomware, trojans, and zero-day threats",
@@ -15,8 +26,13 @@
     "Value for Money — We compare protection quality against subscription pricing and device coverage"
   ],
   "seoMeta": {
-    "title": "10 Best Antivirus Software of 2026 — Expert Reviews & Rankings | BestTopReviews",
-    "description": "We tested 20+ antivirus solutions to find the 10 best. Compare malware protection, system performance, and pricing. Expert reviews updated June 2026.",
-    "keywords": ["best antivirus", "antivirus review", "antivirus comparison", "malware protection"]
+    "title": "The Best Antivirus Software of 2026 — Our Editors' Picks",
+    "description": "We tested the top Antivirus Software and narrowed it down to the 10 worth your money. Compare our picks and what we'd actually buy in 2026.",
+    "keywords": [
+      "best antivirus",
+      "antivirus review",
+      "antivirus comparison",
+      "malware protection"
+    ]
   }
 }

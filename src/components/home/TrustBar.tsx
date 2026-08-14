@@ -1,10 +1,10 @@
 import { Container } from "@/components/ui";
 
 const TRUST_ITEMS = [
-  { icon: "🔍", label: "2,000+ Hours of Testing" },
-  { icon: "📋", label: "300+ Products Reviewed" },
-  { icon: "🔄", label: "Updated Weekly" },
-  { icon: "⚡", label: "Independent & Unbiased" },
+  { icon: "🔍", label: "Hands-On, Not Hype" },
+  { icon: "✍️", label: "Editor-Curated Picks" },
+  { icon: "🧾", label: "We Test What We Recommend" },
+  { icon: "🚫", label: "No Pay-to-Play" },
 ];
 
 export function TrustBar() {

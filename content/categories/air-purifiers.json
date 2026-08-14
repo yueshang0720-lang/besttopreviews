@@ -1,7 +1,7 @@
 {
   "slug": "air-purifiers",
   "name": "Air Purifiers",
-  "description": "Breathe cleaner air with the best air purifiers for allergies, pets, smoke, and large rooms.",
+  "description": "Our editors tested the top air purifiers to find the ones that actually clear the air — and which ones aren't worth the hype.",
   "longDescription": "We measured CADR, noise levels, and filter efficiency of 18 air purifiers across small, medium, and large room scenarios. Our rankings help you choose the right purifier for your space and needs.",
   "icon": "air-icon.svg",
   "image": "air-hero.jpg",
@@ -21,9 +21,9 @@
     "Coverage — Effective room size and air changes per hour at recommended settings"
   ],
   "seoMeta": {
-    "t": "10 Best Air Purifiers of 2026 — Expert Reviews & Rankings | BestTopReviews",
-    "d": "We tested 18 air purifiers to find the 10 best. Compare CADR, noise, filter costs, and smart features.",
-    "k": [
+    "title": "The Best Air Purifiers of 2026 — Our Editors' Picks",
+    "description": "We tested the top Air Purifiers and narrowed it down to the 5 worth your money. Compare our picks and what we'd actually buy in 2026.",
+    "keywords": [
       "best air purifier",
       "air purifier review",
       "HEPA filter"

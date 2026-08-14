@@ -11,7 +11,7 @@ export function CategoryGrid({ categories }: { categories: Category[] }) {
       <Container>
         <SectionHeading
           title="Explore Our Reviews"
-          subtitle="In-depth testing and honest comparisons across the categories that matter most."
+          subtitle="Editor-curated roundups across the categories that matter most."
         />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {categories.map((cat) => (

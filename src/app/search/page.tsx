@@ -4,7 +4,7 @@ import { SearchContent } from "./SearchContent";
 
 export const metadata = {
   title: "Search | BestTopReviews",
-  description: "Search our database of expert reviews and comparisons.",
+  description: "Search our library of independent reviews and editor-curated guides.",
 };
 
 export default function SearchPage() {

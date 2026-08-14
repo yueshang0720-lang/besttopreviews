@@ -1,7 +1,7 @@
 {
   "slug": "smartphones",
   "name": "Smartphones",
-  "description": "Find the best smartphone for your needs and budget. Expert reviews of flagship, mid-range, and budget phones.",
+  "description": "The phones our editors would actually buy this year, across every price point.",
   "longDescription": "We tested 25+ smartphones over 6 months, evaluating camera performance, battery life, display quality, and real-world speed. Our rankings cover every price point.",
   "icon": "smartphone-icon.svg",
   "image": "smartphone-hero.jpg",
@@ -21,9 +21,9 @@
     "Value — Features per dollar across flagship, mid-range, and budget tiers"
   ],
   "seoMeta": {
-    "t": "10 Best Smartphones of 2026 — Expert Reviews & Rankings | BestTopReviews",
-    "d": "We tested 25+ smartphones to find the 10 best. Compare cameras, battery, display, and pricing.",
-    "k": [
+    "title": "The Best Smartphones of 2026 — Our Editors' Picks",
+    "description": "We tested the top Smartphones and narrowed it down to the 5 worth your money. Compare our picks and what we'd actually buy in 2026.",
+    "keywords": [
       "best smartphone",
       "phone review",
       "smartphone comparison"

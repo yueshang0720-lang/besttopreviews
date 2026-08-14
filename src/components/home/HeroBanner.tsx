@@ -77,7 +77,7 @@ export function HeroBanner() {
           {/* Left: content */}
           <div className="flex-1 max-w-3xl transition-opacity duration-500" key={current}>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-white/80 text-xs mb-3">
-              {s.emoji} Updated June 2026 &bull; Expert Reviews
+              {s.emoji} June 2026 &bull; Editor's Picks
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
               {s.title}

@@ -119,7 +119,7 @@ export function FeaturedDeals({ products }: { products: Product[] }) {
             🔥 Today&apos;s Top Deals
           </h2>
           <p className="mt-2 text-slate-500 text-center max-w-2xl mx-auto">
-            Our experts hand-picked these products with the best value. Exclusive discounts available through our links.
+            Our editors hand-picked these products for the best value. Exclusive discounts available through our links.
           </p>
         </div>
 

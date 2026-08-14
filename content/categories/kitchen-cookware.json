@@ -1,7 +1,7 @@
 {
   "slug": "kitchen-cookware",
   "name": "Kitchen & Cookware",
-  "description": "Upgrade your kitchen with the best non-toxic cookware, pans, and cooking tools. Expert reviews of ceramic, stainless steel, and cast iron options.",
+  "description": "Non-toxic, durable, and genuinely useful — our editors' picks for cookware that earns its shelf space.",
   "longDescription": "We tested 15 cookware brands for heat distribution, non-stick durability, ease of cleaning, and safety certifications. Our picks help you cook better with fewer chemicals.",
   "icon": "kitchen-cookware-icon.svg",
   "image": "kitchen-cookware-hero.jpg",
@@ -20,9 +20,9 @@
     "Features"
   ],
   "seoMeta": {
-    "t": "Best Kitchen Cookware of 2026 — Expert Reviews | BestTopReviews",
-    "d": "We tested 15 cookware brands to find the best non-toxic pots and pans. Compare ceramic, stainless steel, and cast iron.",
-    "k": [
+    "title": "The Best Kitchen & Cookware of 2026 — Our Editors' Picks",
+    "description": "We tested the top Kitchen & Cookware and narrowed it down to the 4 worth your money. Compare our picks and what we'd actually buy in 2026.",
+    "keywords": [
       "best cookware",
       "ceramic pan review",
       "non-toxic cookware"

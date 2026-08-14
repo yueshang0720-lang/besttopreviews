@@ -1,7 +1,7 @@
 {
   "slug": "laptops",
   "name": "Laptops",
-  "description": "From ultrabooks to gaming rigs, find the best laptop for work, study, or play.",
+  "description": "The laptops our editors would recommend to a friend, across every budget and use case.",
   "longDescription": "We benchmarked 20+ laptops across CPU performance, battery life, display quality, and build quality. Whether you need a portable workhorse or a gaming powerhouse, our top 10 has you covered.",
   "icon": "laptop-icon.svg",
   "image": "laptop-hero.jpg",
@@ -21,9 +21,9 @@
     "Value — Price-to-performance ratio across budget, mid-range, and premium tiers"
   ],
   "seoMeta": {
-    "t": "10 Best Laptops of 2026 — Expert Reviews & Rankings | BestTopReviews",
-    "d": "We tested 20+ laptops to find the 10 best. Compare performance, battery, display, and pricing.",
-    "k": [
+    "title": "The Best Laptops of 2026 — Our Editors' Picks",
+    "description": "We tested the top Laptops and narrowed it down to the 5 worth your money. Compare our picks and what we'd actually buy in 2026.",
+    "keywords": [
       "best laptop",
       "laptop review",
       "laptop comparison"

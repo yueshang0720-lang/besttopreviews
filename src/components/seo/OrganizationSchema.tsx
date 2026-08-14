@@ -9,7 +9,7 @@ export function OrganizationSchema() {
     logo: `${SITE_URL}/images/brand/logo.svg`,
     sameAs: [],
     description:
-      "Expert reviews and comparisons of the best software and services.",
+      "Independent reviews and editor-curated buying guides for tech, home, and everyday products.",
   };
 
   return (

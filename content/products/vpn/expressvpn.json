@@ -90,9 +90,9 @@
   "lastUpdated": "2026-06-10T00:00:00Z",
   "reviewDate": "2024-02-15T00:00:00Z",
   "author": {
-    "name": "Sarah Mitchell",
-    "title": "Senior Tech Reviewer",
-    "bio": "Sarah has been evaluating VPN services and cybersecurity products for 7 years. She specializes in streaming performance testing and privacy policy analysis.",
+    "name": "Evan Brooks",
+    "title": "Contributing Editor, Home & Audio",
+    "bio": "Evan is a contributing editor covering home tech and audio. He's spent seven years reviewing gadgets and writing buying guides.",
     "avatar": "sarah-mitchell.jpg"
   },
   "affiliateUrl": "https://expressvpn.com",
@@ -113,8 +113,14 @@
     "warrantCanary": true
   },
   "seoMeta": {
-    "title": "ExpressVPN Review 2026: 9.5/10 — Premium VPN Worth the Price? | BestTopReviews",
-    "description": "Complete ExpressVPN review: speed tests, streaming results, pricing breakdown. Rated 9.5/10 after extensive testing. See how it compares to NordVPN.",
-    "keywords": ["ExpressVPN review", "ExpressVPN 2026", "best VPN", "premium VPN", "VPN review"]
+    "title": "ExpressVPN Review 2026: Our Editors' Honest Take",
+    "description": "Our editors spent weeks with ExpressVPN. Here's what we liked, what we didn't, and who it's actually for.",
+    "keywords": [
+      "ExpressVPN review",
+      "ExpressVPN 2026",
+      "best VPN",
+      "premium VPN",
+      "VPN review"
+    ]
   }
 }

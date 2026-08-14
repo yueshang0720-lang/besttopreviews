@@ -9,9 +9,9 @@ import { loadAllCategories } from "@/lib/content/categories";
 import { loadFeaturedProducts, loadDealsProducts, loadLatestReviews } from "@/lib/content/products";
 
 export const metadata: Metadata = {
-  title: "BestTopReviews — Expert Reviews & Comparisons",
+  title: "BestTopReviews — Independent Reviews & Editor-Curated Picks",
   description:
-    "Expert reviews and comparisons of the best software, electronics, and home appliances. Honest ratings and exclusive deals to help you make informed decisions.",
+    "Independent, hands-on reviews and editor-curated picks across tech, home, audio, and more. We test the products, so you can shop with confidence.",
 };
 
 export default async function HomePage() {

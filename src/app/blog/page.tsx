@@ -5,7 +5,7 @@ import { formatDate } from "@/lib/utils";
 
 export const metadata = {
   title: "Buying Guides & Articles | BestTopReviews",
-  description: "Expert buying guides, comparisons, and educational articles to help you make informed decisions.",
+  description: "Editor-curated buying guides, comparisons, and clear explainers to help you shop smarter.",
 };
 
 export default async function BlogIndexPage() {
@@ -16,7 +16,7 @@ export default async function BlogIndexPage() {
       <div className="py-12">
         <div className="mb-8">
           <h1 className="text-3xl font-extrabold text-slate-900">Buying Guides &amp; Articles</h1>
-          <p className="mt-2 text-slate-500">Expert insights to help you make informed decisions.</p>
+          <p className="mt-2 text-slate-500">Clear, no-fluff guidance from our editors.</p>
         </div>
 
         {posts.length === 0 ? (

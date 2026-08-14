@@ -40,7 +40,7 @@ export function CategorySidebar({
             Best {categoryName} of 2026
           </h3>
           <p className="text-white/70 text-xs mt-1">
-            {products.length} products tested &bull; Expert reviews
+            {products.length} products tested &bull; Editor reviews
           </p>
         </div>
       </div>
